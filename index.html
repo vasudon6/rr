@@ -1,0 +1,1110 @@
+<!doctype html>
+<html lang="en" data-layout="modern" data-theme="medical" data-modules="hero,services,about,team,testimonials,contact,appointment">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vasu Dental Clinic - Modern Dental Care & Cosmetic Dentistry</title>
+    <meta name="description" content="Experience exceptional dental care at Vasu Dental Clinic. Modern treatments, experienced dentists, and comfortable environment for all your dental needs.">
+    <meta name="keywords" content="dental clinic, dentist, cosmetic dentistry, teeth whitening, dental implants, orthodontics">
+    <link rel="canonical" href="https://vasudental.com">
+    
+    <meta property="og:title" content="Vasu Dental Clinic - Modern Dental Care">
+    <meta property="og:description" content="Experience exceptional dental care at Vasu Dental Clinic. Modern treatments, experienced dentists, and comfortable environment.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://vasudental.com">
+    <meta property="og:image" content="https://vasudental.com/og-image.jpg">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Vasu Dental Clinic - Modern Dental Care">
+    <meta name="twitter:description" content="Experience exceptional dental care at Vasu Dental Clinic. Modern treatments, experienced dentists, and comfortable environment.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "DentalClinic",
+        "name": "Vasu Dental Clinic",
+        "description": "Modern dental clinic providing comprehensive dental care services",
+        "url": "https://vasudental.com",
+        "telephone": "+1-555-DENTAL",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "123 Health Street",
+            "addressLocality": "Medical District",
+            "addressRegion": "CA",
+            "postalCode": "90210"
+        },
+        "openingHours": "Mo-Fr 08:00-18:00, Sa 09:00-15:00",
+        "priceRange": "$$"
+    }
+    </script>
+    
+    <style>
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translateX(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        @keyframes slideInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes scaleIn {
+            from {
+                opacity: 0;
+                transform: scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+        
+        @keyframes bounce {
+            0%, 20%, 53%, 80%, 100% {
+                transform: translate3d(0,0,0);
+            }
+            40%, 43% {
+                transform: translate3d(0, -10px, 0);
+            }
+            70% {
+                transform: translate3d(0, -5px, 0);
+            }
+            90% {
+                transform: translate3d(0, -2px, 0);
+            }
+        }
+        
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+        
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+        
+        .animate-fadeInUp {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+        
+        .animate-fadeInLeft {
+            animation: fadeInLeft 0.8s ease-out forwards;
+        }
+        
+        .animate-fadeInRight {
+            animation: fadeInRight 0.8s ease-out forwards;
+        }
+        
+        .animate-slideInDown {
+            animation: slideInDown 0.6s ease-out forwards;
+        }
+        
+        .animate-scaleIn {
+            animation: scaleIn 0.6s ease-out forwards;
+        }
+        
+        .animate-bounce {
+            animation: bounce 2s infinite;
+        }
+        
+        .animate-pulse {
+            animation: pulse 2s infinite;
+        }
+        
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        .animate-delay-100 {
+            animation-delay: 0.1s;
+        }
+        
+        .animate-delay-200 {
+            animation-delay: 0.2s;
+        }
+        
+        .animate-delay-300 {
+            animation-delay: 0.3s;
+        }
+        
+        .animate-delay-400 {
+            animation-delay: 0.4s;
+        }
+        
+        .animate-delay-500 {
+            animation-delay: 0.5s;
+        }
+        
+        .animate-delay-600 {
+            animation-delay: 0.6s;
+        }
+        
+        .opacity-0 {
+            opacity: 0;
+        }
+        
+        .animate-on-scroll {
+            opacity: 0;
+        }
+        
+        .animate-on-scroll.animate {
+            opacity: 1;
+        }
+
+        .glassmorphism {
+            background: rgba(255, 255, 255, 0.25);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+        }
+
+        .glassmorphism-dark {
+            background: rgba(0, 0, 0, 0.25);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-sky-100 via-blue-50 to-sky-200 text-gray-900">
+    <header class="fixed top-0 w-full glassmorphism z-50 animate-slideInDown">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-2 animate-fadeInLeft">
+                    <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center animate-pulse">
+                        <i data-lucide="smile" class="w-5 h-5 text-white"></i>
+                    </div>
+                    <span class="text-xl font-bold text-gray-900">Vasu Dental</span>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8 animate-fadeInUp animate-delay-200">
+                    <a href="#home" class="text-gray-700 hover:text-blue-600 transition-all duration-300 hover:scale-105">Home</a>
+                    <a href="#services" class="text-gray-700 hover:text-blue-600 transition-all duration-300 hover:scale-105">Services</a>
+                    <a href="#about" class="text-gray-700 hover:text-blue-600 transition-all duration-300 hover:scale-105">About</a>
+                    <a href="#team" class="text-gray-700 hover:text-blue-600 transition-all duration-300 hover:scale-105">Team</a>
+                    <a href="#testimonials" class="text-gray-700 hover:text-blue-600 transition-all duration-300 hover:scale-105">Reviews</a>
+                    <a href="#gallery" class="text-gray-700 hover:text-blue-600 transition-all duration-300 hover:scale-105">Gallery</a>
+                    <a href="#contact" class="text-gray-700 hover:text-blue-600 transition-all duration-300 hover:scale-105">Contact</a>
+                </div>
+                
+                <div class="flex items-center space-x-4 animate-fadeInRight animate-delay-300">
+                    <a href="tel:+1-555-DENTAL" class="hidden sm:flex items-center space-x-2 text-blue-600 hover:text-blue-700 transition-all duration-300 hover:scale-105">
+                        <i data-lucide="phone" class="w-4 h-4"></i>
+                        <span class="font-medium">Call Now</span>
+                    </a>
+                    <button id="book-appointment-btn" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-all duration-300 hover:scale-105 hover:shadow-lg">
+                        Book Appointment
+                    </button>
+                    <button class="md:hidden" id="mobile-menu-btn">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="pt-16 bg-gradient-to-br from-sky-100 via-blue-50 to-sky-200 overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div class="animate-on-scroll">
+                        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight animate-fadeInUp">
+                            Your Smile is Our <span class="text-blue-600 animate-pulse">Priority</span>
+                        </h1>
+                        <p class="text-xl text-gray-600 mt-6 leading-relaxed animate-fadeInUp animate-delay-200">
+                            Experience world-class dental care with our modern treatments, advanced technology, and compassionate team dedicated to your oral health.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4 mt-8 animate-fadeInUp animate-delay-400">
+                            <button class="glassmorphism text-blue-600 px-8 py-4 rounded-lg text-lg font-semibold hover:bg-blue-600 hover:text-white transition-all duration-300 hover:scale-105 hover:shadow-xl">
+                                Schedule Consultation
+                            </button>
+                            <button class="glassmorphism text-gray-700 px-8 py-4 rounded-lg text-lg font-semibold hover:bg-white hover:text-blue-600 transition-all duration-300 hover:scale-105">
+                                Virtual Tour
+                            </button>
+                        </div>
+                        <div class="flex items-center space-x-8 mt-12 animate-fadeInUp animate-delay-600">
+                            <div class="text-center glassmorphism p-4 rounded-xl animate-bounce animate-delay-100">
+                                <div class="text-3xl font-bold text-blue-600">15+</div>
+                                <div class="text-gray-600">Years Experience</div>
+                            </div>
+                            <div class="text-center glassmorphism p-4 rounded-xl animate-bounce animate-delay-200">
+                                <div class="text-3xl font-bold text-blue-600">5000+</div>
+                                <div class="text-gray-600">Happy Patients</div>
+                            </div>
+                            <div class="text-center glassmorphism p-4 rounded-xl animate-bounce animate-delay-300">
+                                <div class="text-3xl font-bold text-blue-600">98%</div>
+                                <div class="text-gray-600">Success Rate</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="relative animate-on-scroll">
+                        <div class="relative w-full animate-fadeInRight animate-float" style="padding-top:75%">
+                            <img src="https://cdn.ailandingpage.ai/landingpage_io/76d9c758-0454-49a8-8e73-d515f4c29090/76d9c758-0454-49a8-8e73-d515f4c29090/auto-img-1/0c955b9f1d_0.png" 
+                                 alt="Modern dental clinic interior" 
+                                 class="absolute inset-0 w-full h-full object-cover rounded-2xl shadow-2xl block rounded-lg hover:scale-105 transition-transform duration-500"
+                                 width="600" height="450" loading="eager" decoding="async"
+                                 style="aspect-ratio:600/450;">
+                        </div>
+                        <div class="absolute -bottom-6 -left-6 glassmorphism p-6 rounded-xl shadow-lg animate-scaleIn animate-delay-500">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center animate-pulse">
+                                    <i data-lucide="check" class="w-6 h-6 text-green-600"></i>
+                                </div>
+                                <div>
+                                    <div class="font-semibold text-gray-900">Pain-Free Treatment</div>
+                                    <div class="text-gray-600">Advanced comfort technology</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="py-20 bg-gradient-to-br from-sky-100 via-blue-50 to-sky-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16 animate-on-scroll">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4 animate-fadeInUp">
+                        Comprehensive Dental Services
+                    </h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto animate-fadeInUp animate-delay-200">
+                        From routine cleanings to advanced cosmetic procedures, we offer complete dental care using the latest technology and techniques.
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="glassmorphism p-8 rounded-2xl hover:shadow-lg transition-all duration-500 hover:scale-105 animate-on-scroll animate-fadeInUp animate-delay-100">
+                        <div class="w-16 h-16 bg-blue-100 rounded-xl flex items-center justify-center mb-6 animate-bounce">
+                            <i data-lucide="shield-check" class="w-8 h-8 text-blue-600"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Preventive Care</h3>
+                        <p class="text-gray-600 mb-6">Regular cleanings, exams, and preventive treatments to maintain optimal oral health.</p>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-600 mr-2"></i>Dental Cleanings</li>
+                            <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-600 mr-2"></i>Oral Examinations</li>
+                            <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-600 mr-2"></i>Fluoride Treatments</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="glassmorphism p-8 rounded-2xl hover:shadow-lg transition-all duration-500 hover:scale-105 animate-on-scroll animate-fadeInUp animate-delay-200">
+                        <div class="w-16 h-16 bg-purple-100 rounded-xl flex items-center justify-center mb-6 animate-bounce animate-delay-100">
+                            <i data-lucide="sparkles" class="w-8 h-8 text-purple-600"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Cosmetic Dentistry</h3>
+                        <p class="text-gray-600 mb-6">Transform your smile with our advanced cosmetic dental procedures.</p>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-600 mr-2"></i>Teeth Whitening</li>
+                            <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-600 mr-2"></i>Porcelain Veneers</li>
+                            <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-600 mr-2"></i>Smile Makeovers</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="glassmorphism p-8 rounded-2xl hover:shadow-lg transition-all duration-500 hover:scale-105 animate-on-scroll animate-fadeInUp animate-delay-300">
+                        <div class="w-16 h-16 bg-green-100 rounded-xl flex items-center justify-center mb-6 animate-bounce animate-delay-200">
+                            <i data-lucide="wrench" class="w-8 h-8 text-green-600"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Restorative Care</h3>
+                        <p class="text-gray-600 mb-6">Repair and restore damaged teeth with durable, natural-looking solutions.</p>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-600 mr-2"></i>Dental Implants</li>
+                            <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-600 mr-2"></i>Crowns & Bridges</li>
+                            <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-600 mr-2"></i>Root Canal Therapy</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="glassmorphism p-8 rounded-2xl hover:shadow-lg transition-all duration-500 hover:scale-105 animate-on-scroll animate-fadeInUp animate-delay-400">
+                        <div class="w-16 h-16 bg-orange-100 rounded-xl flex items-center justify-center mb-6 animate-bounce animate-delay-300">
+                            <i data-lucide="align-center" class="w-8 h-8 text-orange-600"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Orthodontics</h3>
+                        <p class="text-gray-600 mb-6">Straighten your teeth with traditional braces or modern clear aligners.</p>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-600 mr-2"></i>Clear Aligners</li>
+                            <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-600 mr-2"></i>Traditional Braces</li>
+                            <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-600 mr-2"></i>Retainers</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="glassmorphism p-8 rounded-2xl hover:shadow-lg transition-all duration-500 hover:scale-105 animate-on-scroll animate-fadeInUp animate-delay-500">
+                        <div class="w-16 h-16 bg-red-100 rounded-xl flex items-center justify-center mb-6 animate-bounce animate-delay-400">
+                            <i data-lucide="zap" class="w-8 h-8 text-red-600"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Emergency Care</h3>
+                        <p class="text-gray-600 mb-6">Immediate dental care for urgent situations and dental emergencies.</p>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-600 mr-2"></i>Same-Day Appointments</li>
+                            <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-600 mr-2"></i>Pain Relief</li>
+                            <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-600 mr-2"></i>24/7 Support</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="glassmorphism p-8 rounded-2xl hover:shadow-lg transition-all duration-500 hover:scale-105 animate-on-scroll animate-fadeInUp animate-delay-600">
+                        <div class="w-16 h-16 bg-indigo-100 rounded-xl flex items-center justify-center mb-6 animate-bounce animate-delay-500">
+                            <i data-lucide="heart" class="w-8 h-8 text-indigo-600"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Pediatric Dentistry</h3>
+                        <p class="text-gray-600 mb-6">Specialized dental care for children in a comfortable, friendly environment.</p>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-600 mr-2"></i>Child-Friendly Care</li>
+                            <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-600 mr-2"></i>Preventive Education</li>
+                            <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-600 mr-2"></i>Gentle Treatments</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="py-20 bg-gradient-to-br from-sky-100 via-blue-50 to-sky-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid lg:grid-cols-2 gap-16 items-center">
+                    <div class="animate-on-scroll">
+                        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6 animate-fadeInLeft">
+                            About Vasu Dental Clinic
+                        </h2>
+                        <p class="text-lg text-gray-600 mb-6 animate-fadeInLeft animate-delay-200">
+                            For over 15 years, Vasu Dental Clinic has been at the forefront of modern dentistry, combining cutting-edge technology with compassionate care to deliver exceptional results for our patients.
+                        </p>
+                        <p class="text-gray-600 mb-8 animate-fadeInLeft animate-delay-300">
+                            Our state-of-the-art facility features the latest dental equipment and techniques, ensuring that every treatment is performed with precision and comfort. We believe that everyone deserves a healthy, beautiful smile, and we're committed to making that vision a reality.
+                        </p>
+                        
+                        <div class="grid sm:grid-cols-2 gap-6 mb-8">
+                            <div class="flex items-start space-x-3 glassmorphism p-4 rounded-xl animate-fadeInLeft animate-delay-400">
+                                <div class="w-8 h-8 bg-blue-100 rounded-lg flex items-center justify-center flex-shrink-0 mt-1 animate-pulse">
+                                    <i data-lucide="award" class="w-4 h-4 text-blue-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Award-Winning Care</h4>
+                                    <p class="text-gray-600 text-sm">Recognized for excellence in dental care</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-3 glassmorphism p-4 rounded-xl animate-fadeInLeft animate-delay-500">
+                                <div class="w-8 h-8 bg-green-100 rounded-lg flex items-center justify-center flex-shrink-0 mt-1 animate-pulse">
+                                    <i data-lucide="users" class="w-4 h-4 text-green-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Expert Team</h4>
+                                    <p class="text-gray-600 text-sm">Highly trained dental professionals</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-3 glassmorphism p-4 rounded-xl animate-fadeInLeft animate-delay-600">
+                                <div class="w-8 h-8 bg-purple-100 rounded-lg flex items-center justify-center flex-shrink-0 mt-1 animate-pulse">
+                                    <i data-lucide="cpu" class="w-4 h-4 text-purple-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Advanced Technology</h4>
+                                    <p class="text-gray-600 text-sm">Latest dental equipment and techniques</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-3 glassmorphism p-4 rounded-xl animate-fadeInLeft animate-delay-700">
+                                <div class="w-8 h-8 bg-orange-100 rounded-lg flex items-center justify-center flex-shrink-0 mt-1 animate-pulse">
+                                    <i data-lucide="clock" class="w-4 h-4 text-orange-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Flexible Hours</h4>
+                                    <p class="text-gray-600 text-sm">Convenient scheduling options</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <button class="glassmorphism text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-blue-600 hover:text-white transition-all duration-300 hover:scale-105 hover:shadow-lg animate-fadeInLeft animate-delay-800">
+                            Learn More About Us
+                        </button>
+                    </div>
+                    
+                    <div class="relative animate-on-scroll">
+                        <div class="relative w-full animate-fadeInRight animate-float" style="padding-top:66.67%">
+                            <img src="https://cdn.ailandingpage.ai/landingpage_io/76d9c758-0454-49a8-8e73-d515f4c29090/76d9c758-0454-49a8-8e73-d515f4c29090/auto-img-2/8fd74d83e9_0.png" 
+                                 alt="Modern dental clinic equipment and technology" 
+                                 class="absolute inset-0 w-full h-full object-cover rounded-2xl shadow-xl block rounded-lg hover:scale-105 transition-transform duration-500"
+                                 width="600" height="400" loading="lazy" decoding="async"
+                                 style="aspect-ratio:600/400;">
+                        </div>
+                        <div class="absolute -top-6 -right-6 glassmorphism p-4 rounded-xl shadow-lg animate-scaleIn animate-delay-500">
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-blue-600 animate-bounce">15+</div>
+                                <div class="text-gray-600 text-sm">Years</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="team" class="py-20 bg-gradient-to-br from-sky-100 via-blue-50 to-sky-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16 animate-on-scroll">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4 animate-fadeInUp">
+                        Meet Our Expert Team
+                    </h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto animate-fadeInUp animate-delay-200">
+                        Our experienced dental professionals are dedicated to providing you with the highest quality care in a comfortable and welcoming environment.
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="text-center glassmorphism p-6 rounded-2xl animate-on-scroll animate-fadeInUp animate-delay-100">
+                        <div class="relative w-full mb-6 animate-float" style="padding-top:100%">
+                            <img src="https://cdn.ailandingpage.ai/landingpage_io/76d9c758-0454-49a8-8e73-d515f4c29090/76d9c758-0454-49a8-8e73-d515f4c29090/auto-img-3/4bb1b46521_0.png" 
+                                 alt="Dr. Sarah Johnson - Lead Dentist" 
+                                 class="absolute inset-0 w-full h-full object-cover rounded-2xl shadow-lg block rounded-lg hover:scale-105 transition-transform duration-500"
+                                 width="300" height="300" loading="lazy" decoding="async"
+                                 style="aspect-ratio:300/300;">
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Dr. Sarah Johnson</h3>
+                        <p class="text-blue-600 font-medium mb-3">Lead Dentist & Founder</p>
+                        <p class="text-gray-600 mb-4">15+ years of experience in general and cosmetic dentistry. Specializes in smile makeovers and advanced restorative procedures.</p>
+                        <div class="flex justify-center space-x-3">
+                            <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center hover:scale-110 transition-transform duration-300 animate-pulse">
+                                <i data-lucide="linkedin" class="w-4 h-4 text-blue-600"></i>
+                            </div>
+                            <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center hover:scale-110 transition-transform duration-300 animate-pulse">
+                                <i data-lucide="mail" class="w-4 h-4 text-blue-600"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="text-center glassmorphism p-6 rounded-2xl animate-on-scroll animate-fadeInUp animate-delay-200">
+                        <div class="relative w-full mb-6 animate-float animate-delay-100" style="padding-top:100%">
+                            <img src="https://cdn.ailandingpage.ai/landingpage_io/76d9c758-0454-49a8-8e73-d515f4c29090/76d9c758-0454-49a8-8e73-d515f4c29090/auto-img-4/f872b93d3a_0.png" 
+                                 alt="Dr. Michael Chen - Orthodontist" 
+                                 class="absolute inset-0 w-full h-full object-cover rounded-2xl shadow-lg block rounded-lg hover:scale-105 transition-transform duration-500"
+                                 width="300" height="300" loading="lazy" decoding="async"
+                                 style="aspect-ratio:300/300;">
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Dr. Michael Chen</h3>
+                        <p class="text-blue-600 font-medium mb-3">Orthodontist</p>
+                        <p class="text-gray-600 mb-4">Specialist in orthodontics with expertise in clear aligners, traditional braces, and complex bite corrections.</p>
+                        <div class="flex justify-center space-x-3">
+                            <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center hover:scale-110 transition-transform duration-300 animate-pulse">
+                                <i data-lucide="linkedin" class="w-4 h-4 text-blue-600"></i>
+                            </div>
+                            <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center hover:scale-110 transition-transform duration-300 animate-pulse">
+                                <i data-lucide="mail" class="w-4 h-4 text-blue-600"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="text-center glassmorphism p-6 rounded-2xl animate-on-scroll animate-fadeInUp animate-delay-300">
+                        <div class="relative w-full mb-6 animate-float animate-delay-200" style="padding-top:100%">
+                            <img src="https://cdn.ailandingpage.ai/landingpage_io/76d9c758-0454-49a8-8e73-d515f4c29090/76d9c758-0454-49a8-8e73-d515f4c29090/auto-img-5/d08350b0ba_0.png" 
+                                 alt="Dr. Emily Rodriguez - Pediatric Dentist" 
+                                 class="absolute inset-0 w-full h-full object-cover rounded-2xl shadow-lg block rounded-lg hover:scale-105 transition-transform duration-500"
+                                 width="300" height="300" loading="lazy" decoding="async"
+                                 style="aspect-ratio:300/300;">
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Dr. Emily Rodriguez</h3>
+                        <p class="text-blue-600 font-medium mb-3">Pediatric Dentist</p>
+                        <p class="text-gray-600 mb-4">Dedicated to providing gentle, child-friendly dental care. Creates positive experiences for young patients and their families.</p>
+                        <div class="flex justify-center space-x-3">
+                            <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center hover:scale-110 transition-transform duration-300 animate-pulse">
+                                <i data-lucide="linkedin" class="w-4 h-4 text-blue-600"></i>
+                            </div>
+                            <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center hover:scale-110 transition-transform duration-300 animate-pulse">
+                                <i data-lucide="mail" class="w-4 h-4 text-blue-600"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials" class="py-20 bg-gradient-to-br from-sky-100 via-blue-50 to-sky-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16 animate-on-scroll">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4 animate-fadeInUp">
+                        What Our Patients Say
+                    </h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto animate-fadeInUp animate-delay-200">
+                        Don't just take our word for it. Here's what our satisfied patients have to say about their experience at Vasu Dental Clinic.
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="glassmorphism p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-500 hover:scale-105 animate-on-scroll animate-fadeInUp animate-delay-100">
+                        <div class="flex items-center mb-4">
+                            <div class="flex space-x-1">
+                                <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current animate-bounce"></i>
+                                <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current animate-bounce animate-delay-100"></i>
+                                <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current animate-bounce animate-delay-200"></i>
+                                <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current animate-bounce animate-delay-300"></i>
+                                <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current animate-bounce animate-delay-400"></i>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 mb-6 italic">
+                            "Dr. Johnson and her team transformed my smile completely. The process was comfortable and the results exceeded my expectations. I can't stop smiling!"
+                        </p>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-gray-200 rounded-full mr-4 animate-pulse"></div>
+                            <div>
+                                <div class="font-semibold text-gray-900">Jennifer Martinez</div>
+                                <div class="text-gray-600 text-sm">Marketing Manager</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="glassmorphism p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-500 hover:scale-105 animate-on-scroll animate-fadeInUp animate-delay-200">
+                        <div class="flex items-center mb-4">
+                            <div class="flex space-x-1">
+                                <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current animate-bounce"></i>
+                                <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current animate-bounce animate-delay-100"></i>
+                                <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current animate-bounce animate-delay-200"></i>
+                                <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current animate-bounce animate-delay-300"></i>
+                                <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current animate-bounce animate-delay-400"></i>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 mb-6 italic">
+                            "The clear aligner treatment with Dr. Chen was amazing. Professional service, great results, and the staff made me feel comfortable throughout."
+                        </p>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-gray-200 rounded-full mr-4 animate-pulse"></div>
+                            <div>
+                                <div class="font-semibold text-gray-900">David Thompson</div>
+                                <div class="text-gray-600 text-sm">Software Engineer</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="glassmorphism p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-500 hover:scale-105 animate-on-scroll animate-fadeInUp animate-delay-300">
+                        <div class="flex items-center mb-4">
+                            <div class="flex space-x-1">
+                                <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current animate-bounce"></i>
+                                <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current animate-bounce animate-delay-100"></i>
+                                <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current animate-bounce animate-delay-200"></i>
+                                <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current animate-bounce animate-delay-300"></i>
+                                <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current animate-bounce animate-delay-400"></i>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 mb-6 italic">
+                            "Dr. Rodriguez is wonderful with children. My daughter actually looks forward to her dental visits now. Highly recommend for families!"
+                        </p>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-gray-200 rounded-full mr-4 animate-pulse"></div>
+                            <div>
+                                <div class="font-semibold text-gray-900">Lisa Wang</div>
+                                <div class="text-gray-600 text-sm">Teacher</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-12 animate-on-scroll animate-scaleIn animate-delay-400">
+                    <div class="inline-flex items-center space-x-4 glassmorphism px-8 py-4 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+                        <div class="text-center animate-bounce">
+                            <div class="text-2xl font-bold text-blue-600">4.9</div>
+                            <div class="text-gray-600 text-sm">Average Rating</div>
+                        </div>
+                        <div class="w-px h-12 bg-gray-200"></div>
+                        <div class="text-center animate-bounce animate-delay-100">
+                            <div class="text-2xl font-bold text-blue-600">500+</div>
+                            <div class="text-gray-600 text-sm">Reviews</div>
+                        </div>
+                        <div class="w-px h-12 bg-gray-200"></div>
+                        <div class="text-center animate-bounce animate-delay-200">
+                            <div class="text-2xl font-bold text-blue-600">98%</div>
+                            <div class="text-gray-600 text-sm">Recommend Us</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="py-20 bg-gradient-to-br from-sky-100 via-blue-50 to-sky-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16 animate-on-scroll">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4 animate-fadeInUp">
+                        Our Modern Facility
+                    </h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto animate-fadeInUp animate-delay-200">
+                        Take a virtual tour of our state-of-the-art dental clinic designed for your comfort and equipped with the latest technology.
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="relative group animate-on-scroll animate-fadeInUp animate-delay-100">
+                        <div class="relative w-full hover:scale-105 transition-transform duration-500" style="padding-top:75%">
+                            <img src="https://cdn.ailandingpage.ai/landingpage_io/76d9c758-0454-49a8-8e73-d515f4c29090/76d9c758-0454-49a8-8e73-d515f4c29090/auto-img-6/5d2ffb9bbc_0.png" 
+                                 alt="Modern dental treatment room" 
+                                 class="absolute inset-0 w-full h-full object-cover rounded-xl shadow-lg group-hover:shadow-xl transition-shadow block rounded-lg"
+                                 width="400" height="300" loading="lazy" decoding="async"
+                                 style="aspect-ratio:400/300;">
+                        </div>
+                        <div class="absolute inset-0 glassmorphism-dark opacity-0 group-hover:opacity-100 transition-all rounded-xl flex items-center justify-center">
+                            <div class="animate-bounce">
+                                <i data-lucide="zoom-in" class="w-8 h-8 text-white"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="relative group animate-on-scroll animate-fadeInUp animate-delay-200">
+                        <div class="relative w-full hover:scale-105 transition-transform duration-500" style="padding-top:75%">
+                            <img src="https://cdn.ailandingpage.ai/landingpage_io/76d9c758-0454-49a8-8e73-d515f4c29090/76d9c758-0454-49a8-8e73-d515f4c29090/gallery-2/9603d90ab3_0.png" 
+                                 alt="Reception and waiting area" 
+                                 class="absolute inset-0 w-full h-full object-cover rounded-xl shadow-lg group-hover:shadow-xl transition-shadow block rounded-lg"
+                                 width="400" height="300" loading="lazy" decoding="async"
+                                 style="aspect-ratio:400/300;">
+                        </div>
+                        <div class="absolute inset-0 glassmorphism-dark opacity-0 group-hover:opacity-100 transition-all rounded-xl flex items-center justify-center">
+                            <div class="animate-bounce">
+                                <i data-lucide="zoom-in" class="w-8 h-8 text-white"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="relative group animate-on-scroll animate-fadeInUp animate-delay-300">
+                        <div class="relative w-full hover:scale-105 transition-transform duration-500" style="padding-top:75%">
+                            <img src="https://cdn.ailandingpage.ai/landingpage_io/76d9c758-0454-49a8-8e73-d515f4c29090/76d9c758-0454-49a8-8e73-d515f4c29090/gallery-3/9d370eb059_0.png" 
+                                 alt="Advanced dental equipment" 
+                                 class="absolute inset-0 w-full h-full object-cover rounded-xl shadow-lg group-hover:shadow-xl transition-shadow block rounded-lg"
+                                 width="400" height="300" loading="lazy" decoding="async"
+                                 style="aspect-ratio:400/300;">
+                        </div>
+                        <div class="absolute inset-0 glassmorphism-dark opacity-0 group-hover:opacity-100 transition-all rounded-xl flex items-center justify-center">
+                            <div class="animate-bounce">
+                                <i data-lucide="zoom-in" class="w-8 h-8 text-white"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="relative group animate-on-scroll animate-fadeInUp animate-delay-400">
+                        <div class="relative w-full hover:scale-105 transition-transform duration-500" style="padding-top:75%">
+                            <img src="https://cdn.ailandingpage.ai/landingpage_io/76d9c758-0454-49a8-8e73-d515f4c29090/76d9c758-0454-49a8-8e73-d515f4c29090/gallery-4/f54ae8eb3d_0.png" 
+                                 alt="Sterilization room" 
+                                 class="absolute inset-0 w-full h-full object-cover rounded-xl shadow-lg group-hover:shadow-xl transition-shadow block rounded-lg"
+                                 width="400" height="300" loading="lazy" decoding="async"
+                                 style="aspect-ratio:400/300;">
+                        </div>
+                        <div class="absolute inset-0 glassmorphism-dark opacity-0 group-hover:opacity-100 transition-all rounded-xl flex items-center justify-center">
+                            <div class="animate-bounce">
+                                <i data-lucide="zoom-in" class="w-8 h-8 text-white"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="relative group animate-on-scroll animate-fadeInUp animate-delay-500">
+                        <div class="relative w-full hover:scale-105 transition-transform duration-500" style="padding-top:75%">
+                            <img src="https://cdn.ailandingpage.ai/landingpage_io/76d9c758-0454-49a8-8e73-d515f4c29090/76d9c758-0454-49a8-8e73-d515f4c29090/gallery-5/b5aee251be_0.png" 
+                                 alt="Consultation room" 
+                                 class="absolute inset-0 w-full h-full object-cover rounded-xl shadow-lg group-hover:shadow-xl transition-shadow block rounded-lg"
+                                 width="400" height="300" loading="lazy" decoding="async"
+                                 style="aspect-ratio:400/300;">
+                        </div>
+                        <div class="absolute inset-0 glassmorphism-dark opacity-0 group-hover:opacity-100 transition-all rounded-xl flex items-center justify-center">
+                            <div class="animate-bounce">
+                                <i data-lucide="zoom-in" class="w-8 h-8 text-white"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="relative group animate-on-scroll animate-fadeInUp animate-delay-600">
+                        <div class="relative w-full hover:scale-105 transition-transform duration-500" style="padding-top:75%">
+                            <img src="https://cdn.ailandingpage.ai/landingpage_io/76d9c758-0454-49a8-8e73-d515f4c29090/76d9c758-0454-49a8-8e73-d515f4c29090/gallery-6/91017d0fc9_0.png" 
+                                 alt="X-ray room" 
+                                 class="absolute inset-0 w-full h-full object-cover rounded-xl shadow-lg group-hover:shadow-xl transition-shadow block rounded-lg"
+                                 width="400" height="300" loading="lazy" decoding="async"
+                                 style="aspect-ratio:400/300;">
+                        </div>
+                        <div class="absolute inset-0 glassmorphism-dark opacity-0 group-hover:opacity-100 transition-all rounded-xl flex items-center justify-center">
+                            <div class="animate-bounce">
+                                <i data-lucide="zoom-in" class="w-8 h-8 text-white"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-12 animate-on-scroll animate-fadeInUp animate-delay-700">
+                    <button class="glassmorphism text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-blue-600 hover:text-white transition-all duration-300 hover:scale-105 hover:shadow-lg">
+                        Schedule a Tour
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section id="appointment" class="py-20 bg-gradient-to-br from-sky-100 via-blue-50 to-sky-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16 animate-on-scroll">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4 animate-fadeInUp">
+                        Book Your Appointment
+                    </h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto animate-fadeInUp animate-delay-200">
+                        Schedule your dental appointment easily with our online booking system.
+                    </p>
+                </div>
+                
+                <div class="max-w-4xl mx-auto glassmorphism p-8 rounded-2xl shadow-lg animate-on-scroll animate-fadeInUp animate-delay-300">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-blue-100 rounded-xl flex items-center justify-center mx-auto mb-6 animate-pulse">
+                            <i data-lucide="calendar" class="w-8 h-8 text-blue-600"></i>
+                        </div>
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-4">Online Appointment Booking</h3>
+                        <p class="text-gray-600 mb-8">Choose your preferred date and time for your dental appointment. Our team will confirm your booking within 24 hours.</p>
+                        
+                        <div class="grid md:grid-cols-3 gap-6 mb-8">
+                            <div class="glassmorphism p-6 rounded-xl text-center hover:shadow-lg transition-shadow duration-300">
+                                <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4 animate-bounce">
+                                    <i data-lucide="clock" class="w-6 h-6 text-green-600"></i>
+                                </div>
+                                <h4 class="font-semibold text-gray-900 mb-2">Flexible Scheduling</h4>
+                                <p class="text-gray-600 text-sm">Choose from available time slots that work best for you</p>
+                            </div>
+                            
+                            <div class="glassmorphism p-6 rounded-xl text-center hover:shadow-lg transition-shadow duration-300">
+                                <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4 animate-bounce animate-delay-100">
+                                    <i data-lucide="check-circle" class="w-6 h-6 text-blue-600"></i>
+                                </div>
+                                <h4 class="font-semibold text-gray-900 mb-2">Instant Confirmation</h4>
+                                <p class="text-gray-600 text-sm">Receive immediate booking confirmation via email</p>
+                            </div>
+                            
+                            <div class="glassmorphism p-6 rounded-xl text-center hover:shadow-lg transition-shadow duration-300">
+                                <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4 animate-bounce animate-delay-200">
+                                    <i data-lucide="bell" class="w-6 h-6 text-purple-600"></i>
+                                </div>
+                                <h4 class="font-semibold text-gray-900 mb-2">Appointment Reminders</h4>
+                                <p class="text-gray-600 text-sm">Get SMS and email reminders before your visit</p>
+                            </div>
+                        </div>
+                        
+                        <button class="bg-blue-600 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-blue-700 transition-all duration-300 hover:scale-105 hover:shadow-lg">
+                            Book Appointment Now
+                        </button>
+                        
+                        <p class="text-gray-500 text-sm mt-4">
+                            Or call us directly at <a href="tel:+1-555-DENTAL" class="text-blue-600 hover:underline">+1 (555) DENTAL</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-20 bg-gradient-to-br from-sky-100 via-blue-50 to-sky-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16 animate-on-scroll">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4 animate-fadeInUp">
+                        Contact Us Today
+                    </h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto animate-fadeInUp animate-delay-200">
+                        Ready to start your journey to a healthier, more beautiful smile? Get in touch with us to schedule your appointment.
+                    </p>
+                </div>
+                
+                <div class="grid lg:grid-cols-2 gap-16">
+                    <div class="animate-on-scroll animate-fadeInLeft">
+                        <div class="glassmorphism p-8 rounded-2xl shadow-lg mb-8 hover:shadow-xl transition-shadow duration-300">
+                            <h3 class="text-2xl font-semibold text-gray-900 mb-6">Get in Touch</h3>
+                            <div class="space-y-6">
+                                <div class="flex items-start space-x-4 animate-fadeInLeft animate-delay-100">
+                                    <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center flex-shrink-0 animate-pulse">
+                                        <i data-lucide="map-pin" class="w-6 h-6 text-blue-600"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-gray-900 mb-1">Address</h4>
+                                        <p class="text-gray-600">123 Health Street<br>Medical District, CA 90210</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start space-x-4 animate-fadeInLeft animate-delay-200">
+                                    <div class="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center flex-shrink-0 animate-pulse">
+                                        <i data-lucide="phone" class="w-6 h-6 text-green-600"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-gray-900 mb-1">Phone</h4>
+                                        <p class="text-gray-600">+1 (555) DENTAL<br>+1 (555) 336-8251</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start space-x-4 animate-fadeInLeft animate-delay-300">
+                                    <div class="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center flex-shrink-0 animate-pulse">
+                                        <i data-lucide="mail" class="w-6 h-6 text-purple-600"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-gray-900 mb-1">Email</h4>
+                                        <p class="text-gray-600"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="f29b9c949db28493818796979c86939edc919d9f">[email&#160;protected]</a><br><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="2f4e5f5f4046415b424a415b5c6f594e5c5a4b4a415b4e43014c4042">[email&#160;protected]</a></p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start space-x-4 animate-fadeInLeft animate-delay-400">
+                                    <div class="w-12 h-12 bg-orange-100 rounded-xl flex items-center justify-center flex-shrink-0 animate-pulse">
+                                        <i data-lucide="clock" class="w-6 h-6 text-orange-600"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-gray-900 mb-1">Hours</h4>
+                                        <p class="text-gray-600">
+                                            Mon-Fri: 8:00 AM - 6:00 PM<br>
+                                            Saturday: 9:00 AM - 3:00 PM<br>
+                                            Sunday: Closed
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-blue-600 glassmorphism p-8 rounded-2xl text-white hover:bg-blue-700 transition-colors duration-300 animate-fadeInLeft animate-delay-500">
+                            <h3 class="text-xl font-semibold mb-4">Emergency Care</h3>
+                            <p class="mb-4">Dental emergencies can happen anytime. We offer 24/7 emergency support for urgent dental needs.</p>
+                            <button class="glassmorphism text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-white transition-all duration-300 hover:scale-105">
+                                Emergency Hotline
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="glassmorphism p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 animate-on-scroll animate-fadeInRight">
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-6">Schedule Appointment</h3>
+                        <form class="space-y-6">
+                            <div class="grid sm:grid-cols-2 gap-4">
+                                <div class="animate-fadeInRight animate-delay-100">
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">First Name</label>
+                                    <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent transition-all duration-300 hover:border-blue-400" placeholder="John">
+                                </div>
+                                <div class="animate-fadeInRight animate-delay-200">
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Last Name</label>
+                                    <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent transition-all duration-300 hover:border-blue-400" placeholder="Doe">
+                                </div>
+                            </div>
+                            
+                            <div class="animate-fadeInRight animate-delay-300">
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                                <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent transition-all duration-300 hover:border-blue-400" placeholder="john@example.com">
+                            </div>
+                            
+                            <div class="animate-fadeInRight animate-delay-400">
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Phone</label>
+                                <input type="tel" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent transition-all duration-300 hover:border-blue-400" placeholder="(555) 123-4567">
+                            </div>
+                            
+                            <div class="animate-fadeInRight animate-delay-500">
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Service Needed</label>
+                                <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent transition-all duration-300 hover:border-blue-400">
+                                    <option>General Checkup</option>
+                                    <option>Teeth Cleaning</option>
+                                    <option>Cosmetic Consultation</option>
+                                    <option>Orthodontic Consultation</option>
+                                    <option>Emergency Care</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                            
+                            <div class="animate-fadeInRight animate-delay-600">
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Preferred Date</label>
+                                <input type="date" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent transition-all duration-300 hover:border-blue-400">
+                            </div>
+                            
+                            <div class="animate-fadeInRight animate-delay-700">
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                                <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent transition-all duration-300 hover:border-blue-400" placeholder="Tell us about your dental concerns or questions..."></textarea>
+                            </div>
+                            
+                            <button type="submit" class="w-full bg-blue-600 text-white py-4 rounded-lg font-semibold hover:bg-blue-700 transition-all duration-300 hover:scale-105 hover:shadow-lg animate-fadeInRight animate-delay-800">
+                                Schedule Appointment
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="glassmorphism-dark text-white py-16 animate-on-scroll animate-fadeInUp">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="animate-fadeInUp animate-delay-100">
+                    <div class="flex items-center space-x-2 mb-6">
+                        <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center animate-pulse">
+                            <i data-lucide="smile" class="w-5 h-5 text-white"></i>
+                        </div>
+                        <span class="text-xl font-bold">Vasu Dental</span>
+                    </div>
+                    <p class="text-gray-300 mb-6">
+                        Your trusted partner for comprehensive dental care. Creating beautiful, healthy smiles for over 15 years.
+                    </p>
+                    <div class="flex space-x-4">
+                        <div class="w-10 h-10 glassmorphism rounded-lg flex items-center justify-center hover:bg-blue-600 transition-all duration-300 cursor-pointer hover:scale-110">
+                            <i data-lucide="facebook" class="w-5 h-5"></i>
+                        </div>
+                        <div class="w-10 h-10 glassmorphism rounded-lg flex items-center justify-center hover:bg-blue-600 transition-all duration-300 cursor-pointer hover:scale-110">
+                            <i data-lucide="twitter" class="w-5 h-5"></i>
+                        </div>
+                        <div class="w-10 h-10 glassmorphism rounded-lg flex items-center justify-center hover:bg-blue-600 transition-all duration-300 cursor-pointer hover:scale-110">
+                            <i data-lucide="instagram" class="w-5 h-5"></i>
+                        </div>
+                        <div class="w-10 h-10 glassmorphism rounded-lg flex items-center justify-center hover:bg-blue-600 transition-all duration-300 cursor-pointer hover:scale-110">
+                            <i data-lucide="linkedin" class="w-5 h-5"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="animate-fadeInUp animate-delay-200">
+                    <h4 class="text-lg font-semibold mb-6">Services</h4>
+                    <ul class="space-y-3 text-gray-300">
+                        <li><a href="#" class="hover:text-white transition-all duration-300 hover:scale-105">General Dentistry</a></li>
+                        <li><a href="#" class="hover:text-white transition-all duration-300 hover:scale-105">Cosmetic Dentistry</a></li>
+                        <li><a href="#" class="hover:text-white transition-all duration-300 hover:scale-105">Orthodontics</a></li>
+                        <li><a href="#" class="hover:text-white transition-all duration-300 hover:scale-105">Dental Implants</a></li>
+                        <li><a href="#" class="hover:text-white transition-all duration-300 hover:scale-105">Emergency Care</a></li>
+                        <li><a href="#" class="hover:text-white transition-all duration-300 hover:scale-105">Pediatric Dentistry</a></li>
+                    </ul>
+                </div>
+                
+                <div class="animate-fadeInUp animate-delay-300">
+                    <h4 class="text-lg font-semibold mb-6">Quick Links</h4>
+                    <ul class="space-y-3 text-gray-300">
+                        <li><a href="#about" class="hover:text-white transition-all duration-300 hover:scale-105">About Us</a></li>
+                        <li><a href="#team" class="hover:text-white transition-all duration-300 hover:scale-105">Our Team</a></li>
+                        <li><a href="#testimonials" class="hover:text-white transition-all duration-300 hover:scale-105">Patient Reviews</a></li>
+                        <li><a href="#gallery" class="hover:text-white transition-all duration-300 hover:scale-105">Gallery</a></li>
+                        <li><a href="#" class="hover:text-white transition-all duration-300 hover:scale-105">Insurance</a></li>
+                        <li><a href="#" class="hover:text-white transition-all duration-300 hover:scale-105">Payment Options</a></li>
+                    </ul>
+                </div>
+                
+                <div class="animate-fadeInUp animate-delay-400">
+                    <h4 class="text-lg font-semibold mb-6">Contact Info</h4>
+                    <div class="space-y-4 text-gray-300">
+                        <div class="flex items-start space-x-3">
+                            <i data-lucide="map-pin" class="w-5 h-5 mt-1 flex-shrink-0"></i>
+                            <div>123 Health Street<br>Medical District, CA 90210</div>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i data-lucide="phone" class="w-5 h-5 flex-shrink-0"></i>
+                            <div>+1 (555) DENTAL</div>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i data-lucide="mail" class="w-5 h-5 flex-shrink-0"></i>
+                            <div><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="b4dddad2dbf4c2d5c7c1d0d1dac0d5d89ad7dbd9">[email&#160;protected]</a></div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i data-lucide="clock" class="w-5 h-5 mt-1 flex-shrink-0"></i>
+                            <div>Mon-Fri: 8AM-6PM<br>Sat: 9AM-3PM</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-600 mt-12 pt-8 animate-fadeInUp animate-delay-500">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-gray-300 mb-4 md:mb-0">
+                        © 2024 Vasu Dental Clinic. All rights reserved.
+                    </p>
+                    <div class="flex space-x-6 text-gray-300">
+                        <a href="#" class="hover:text-white transition-all duration-300 hover:scale-105">Privacy Policy</a>
+                        <a href="#" class="hover:text-white transition-all duration-300 hover:scale-105">Terms of Service</a>
+                        <a href="#" class="hover:text-white transition-all duration-300 hover:scale-105">HIPAA Notice</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const nav = document.querySelector('nav');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            // Mobile menu functionality would be implemented here
+            console.log('Mobile menu clicked');
+        });
+
+        // Book appointment button functionality
+        const bookAppointmentBtn = document.getElementById('book-appointment-btn');
+        bookAppointmentBtn.addEventListener('click', () => {
+            document.getElementById('appointment').scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+            });
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Form submission
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your appointment request! We will contact you soon to confirm your appointment.');
+        });
+
+        // Scroll animation observer
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all elements with animate-on-scroll class
+        document.querySelectorAll('.animate-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
